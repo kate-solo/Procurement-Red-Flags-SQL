@@ -105,7 +105,7 @@ median(1 - awarded_net / expected_net) as median_saving
 - Two very large contracts make up 55% of the total value, so results are given as counts and medians.
 - The table on bidders leaves out 15 tenders with several lots or a price that cannot be compared with the expected value.
 
-## Run it
+## Run it (Python 3.11 or later)
 
 ```bash
 python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt && uv tool install dbt-oss==2.0.15

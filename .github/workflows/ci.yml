@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
       - run: uv tool install dbt-oss==2.0.15
-      - run: uv venv && uv pip install -r requirements.txt
+      - run: uv venv --python 3.13 && uv pip install -r requirements.txt
       - run: >
           dbt build --profiles-dir . --vars '{data_dir: data/sample}' --exclude tag:full_data
       - run: uv run --no-project python scripts/report.py
