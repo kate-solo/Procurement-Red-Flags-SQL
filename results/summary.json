@@ -2,14 +2,14 @@
   "contracts": {
     "n": 8027,
     "tenders": 8009,
-    "value_uah_bn": 10.228720616744003
+    "value_uah_bn": 10.22872061674394
   },
   "energy": {
     "All energy": {
       "contracts": 8027,
-      "value_uah_m": 10228.720616743969,
+      "value_uah_m": 10228.72061674394,
       "direct_share": 0.8568581038993397,
-      "direct_share_of_value": 0.5440541584961643,
+      "direct_share_of_value": 0.5440541584961647,
       "tenders": 1131,
       "single_bid_tenders": 271,
       "single_bid_share": 0.2396109637488948,
@@ -17,9 +17,9 @@
     },
     "Electricity": {
       "contracts": 1886,
-      "value_uah_m": 4772.697448718998,
+      "value_uah_m": 4772.697448719008,
       "direct_share": 0.4528101802757158,
-      "direct_share_of_value": 0.037912515166568066,
+      "direct_share_of_value": 0.03791251516656799,
       "tenders": 1014,
       "single_bid_tenders": 243,
       "single_bid_share": 0.23964497041420119,
@@ -27,9 +27,9 @@
     },
     "Gas": {
       "contracts": 5300,
-      "value_uah_m": 4802.763363915005,
+      "value_uah_m": 4802.763363914997,
       "direct_share": 0.9809433962264151,
-      "direct_share_of_value": 0.990236010178571,
+      "direct_share_of_value": 0.9902360101785711,
       "tenders": 101,
       "single_bid_tenders": 13,
       "single_bid_share": 0.12871287128712872,
@@ -37,9 +37,9 @@
     },
     "Heat": {
       "contracts": 841,
-      "value_uah_m": 653.2598041100001,
+      "value_uah_m": 653.2598041099994,
       "direct_share": 0.9809750297265161,
-      "direct_share_of_value": 0.9615834128441577,
+      "direct_share_of_value": 0.961583412844158,
       "tenders": 16,
       "single_bid_tenders": 15,
       "single_bid_share": 0.9375,
@@ -158,32 +158,32 @@
     "1 bidder": {
       "tenders": 260,
       "median_saving": 0.012948090909090992,
-      "avg_saving": 0.039585515396593024,
-      "value_weighted_saving": 0.0015877209883505827
+      "avg_saving": 0.039585515396593066,
+      "value_weighted_saving": 0.0015877209883513599
     },
     "2 bidders": {
       "tenders": 206,
       "median_saving": 0.04903001641348004,
-      "avg_saving": 0.08135507498166994,
-      "value_weighted_saving": 0.12070034187919143
+      "avg_saving": 0.08135507498166995,
+      "value_weighted_saving": 0.12070034187919021
     },
     "3-4 bidders": {
       "tenders": 257,
       "median_saving": 0.05299834230759892,
-      "avg_saving": 0.08938040362133574,
+      "avg_saving": 0.08938040362133579,
       "value_weighted_saving": 0.18588851288095198
     },
     "5 or more": {
       "tenders": 393,
       "median_saving": 0.09990228571428572,
-      "avg_saving": 0.1252078744079651,
-      "value_weighted_saving": 0.11959529789576784
+      "avg_saving": 0.1252078744079649,
+      "value_weighted_saving": 0.11959529789576806
     },
     "All": {
       "tenders": 1116,
       "median_saving": 0.05349286666666664,
-      "avg_saving": 0.08891472923149797,
-      "value_weighted_saving": 0.03368103921802046
+      "avg_saving": 0.08891472923149786,
+      "value_weighted_saving": 0.03368103921801946
     }
   },
   "saving_two_plus": {
@@ -211,7 +211,7 @@
       "indicator": "Shortest time to bid (under 3 days)",
       "unit": "tenders",
       "checked": 1131,
-      "flagged": 323
+      "flagged": 368
     },
     "R018": {
       "indicator": "Single bid received",
@@ -270,7 +270,7 @@
       "share_of_rises_index_linked": 0.6153846153846154
     }
   },
-  "top2_share_of_value": 0.5543266865758725,
+  "top2_share_of_value": 0.554326686575874,
   "why_direct": {
     "All energy": {
       "direct_contracts": 6878,
@@ -307,7 +307,7 @@
       "reason": "Open tender got no bids",
       "contracts": 3468,
       "share_of_direct": 0.5042163419598721,
-      "share_of_direct_value": 0.31326111226737546,
+      "share_of_direct_value": 0.3132611122673754,
       "median_value_uah": 194818.85
     },
     {
@@ -315,7 +315,7 @@
       "reason": "Small purchase, no reason required",
       "contracts": 1935,
       "share_of_direct": 0.2813317824949113,
-      "share_of_direct_value": 0.01199762198221639,
+      "share_of_direct_value": 0.011997621982216381,
       "median_value_uah": 25578.9
     },
     {
@@ -331,7 +331,7 @@
       "reason": "Supplier of last resort or universal service",
       "contracts": 370,
       "share_of_direct": 0.05379470776388485,
-      "share_of_direct_value": 0.021729677093725707,
+      "share_of_direct_value": 0.021729677093725693,
       "median_value_uah": 102281.82
     },
     {
@@ -355,7 +355,7 @@
       "reason": "Buyer is in a combat area",
       "contracts": 36,
       "share_of_direct": 0.005234079674323932,
-      "share_of_direct_value": 0.001950117302191167,
+      "share_of_direct_value": 0.0019501173021911678,
       "median_value_uah": 124737.835
     },
     {
@@ -379,7 +379,7 @@
       "reason": "More services from the same contractor",
       "contracts": 7,
       "share_of_direct": 0.0010177377144518756,
-      "share_of_direct_value": 0.0001932767627095502,
+      "share_of_direct_value": 0.00019327676270955018,
       "median_value_uah": 99473.5
     },
     {

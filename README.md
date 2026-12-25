@@ -47,7 +47,7 @@ Named after the [Open Contracting Partnership's red-flag guide](https://www.open
 |---|---|---|---|
 | R018 | Single bid received | 1,131 tenders | 24% |
 | R013 | No competitive procedure | 8,027 contracts | 86% |
-| R014 | Under 3 days to prepare a bid | 1,131 tenders | 29% |
+| R014 | Under 3 days to prepare a bid | 1,131 tenders | 33% |
 | R069 | Unit price raised by an amendment | 7,747 contracts | 4.1% |
 
 ## Data model

@@ -28,7 +28,7 @@ select
     c.contract_status,
     t.lot_count,
     case when m.competition = 'Competitive' then coalesce(b.bidders, 0) end as bidders,
-    case when m.competition = 'Competitive' then date_diff('hour', t.open_from, t.open_until) / 24.0 end as days_open,
+    case when m.competition = 'Competitive' then epoch(t.open_until - t.open_from) / 86400 end as days_open,
     t.expected_net,
     c.awarded_net,
     c.current_net,
