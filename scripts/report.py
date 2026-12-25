@@ -96,6 +96,10 @@ if not os.environ.get("SKIP_README"):
         "short_checked": f"{r['flags']['R014']['checked']:,}", "short_flagged": f"{r['flags']['R014']['flagged']:,}",
         "short_share": p(r["flags"]["R014"]["flagged"] / r["flags"]["R014"]["checked"]),
     }
+    failed = json.load(open("results/portal_failed_tenders.json"))
+    for k, e in (("gas", "gas"), ("el", "electricity")):
+        values["f_" + k], values["c_" + k] = f"{failed[e]['unsuccessful']:,}", f"{failed[e]['complete']:,}"
+    values["f_on"] = failed["counted_on"]
     for m, v in r["single_bid"].items():
         k = "m_" + m.lower().replace(" ", "_").replace("-", "_").replace("(", "").replace(")", "")
         values[k] = p(v["single_bid_share"]); values[k + "_n"] = f"{v['tenders']:,}"

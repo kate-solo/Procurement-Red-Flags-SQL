@@ -6,7 +6,8 @@
 ## Answer: for gas, 64% of contracts followed a tender nobody entered
 
 **For most gas contracts the buyers report the same story: they held a tender, no bid came, and they then signed directly.** Across all energy, 86% of the 8,027 contracts signed in October 2025 were direct, but 51% of those came after a tender without bids and 28% were
-purchases with no stated reason, nearly all up to UAH 100,000. The reason is what the buyer entered; nobody checked it here.
+purchases with no stated reason, nearly all up to UAH 100,000. The reason is what the buyer entered,
+but the official portal points the same way: 5,276 gas tenders opened in September and October 2025 ended without a winner and only 174 were completed.
 
 **Second finding:** where bids did come, 271 of 1,131 tenders (24%) had a single bidder. Their price was 1.3% below the buyer's
 expected value (median), against 7.4% with two or more bidders.
@@ -89,6 +90,9 @@ median(1 - awarded_net / expected_net) as median_saving
 
 - **Against the official portal:** it lists 8,033 contracts for the month; 8,033 were received and 0 are missing.
   The 8,027 used here leave out 6 that were cancelled later.
+- **Against the portal's own list of failed tenders:** among tenders opened in September and October 2025, 5,276 for gas ended without a winner and 174
+  were completed. For electricity it is the other way round: 398 and 1,876. Counted on 2026-12-25 by `scripts/portal_failed_tenders.py`; "without a
+  winner" also covers tenders where every bid was rejected, and tenders open for more than 7 to 12 days are not counted.
 - **Against the state auditor:** Ukraine's Accounting Chamber reports one participant in 81.8% of open tenders under the wartime rules in 2025, for all goods.
   For energy this project finds 58% of 176 (95% range 51–65%). The scope differs, so this is a comparison of size, not a match.
 - **Same kind of tender:** within electricity bought through the e-catalogue the gap stays: 1.1% with one bidder, 7.2% with more.
@@ -99,7 +103,8 @@ median(1 - awarded_net / expected_net) as median_saving
 - The saving is measured against the buyer's own estimate, which can be too high or too low. The link with the number of bidders is not proof of cause.
 - One month and three energy codes. October is the start of the heating season, so other months may differ.
 - Tenders that ended without any contract are not in the data. Failed tenders are seen only through the direct contract that followed.
-- The legal reason is what the buyer entered. Nobody checked here whether it was justified, and the empty tender itself was not looked up.
+- The legal reason is what the buyer entered. Nobody checked here whether it was justified. Failed tenders were compared as totals, not
+  matched one by one to the contracts.
 - One empty tender can lead to more than one direct contract, so 64% is a share of contracts, not of tenders.
 - Some wartime purchases are hidden or partly hidden for security.
 - Two very large contracts make up 55% of the total value, so results are given as counts and medians.

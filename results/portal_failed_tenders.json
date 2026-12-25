@@ -1,0 +1,13 @@
+{
+  "counted_on": "2026-12-25",
+  "opened_from": "2025-09-01",
+  "opened_to": "2025-10-31",
+  "gas": {
+    "unsuccessful": 5276,
+    "complete": 174
+  },
+  "electricity": {
+    "unsuccessful": 398,
+    "complete": 1876
+  }
+}

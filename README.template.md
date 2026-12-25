@@ -6,7 +6,8 @@
 ## Answer: for gas, {{gas_nobody}} of contracts followed a tender nobody entered
 
 **For most gas contracts the buyers report the same story: they held a tender, no bid came, and they then signed directly.** Across all energy, {{direct_share}} of the {{contracts}} contracts signed in October 2025 were direct, but {{d_empty}} of those came after a tender without bids and {{d_small}} were
-purchases with no stated reason, nearly all up to UAH 100,000. The reason is what the buyer entered; nobody checked it here.
+purchases with no stated reason, nearly all up to UAH 100,000. The reason is what the buyer entered,
+but the official portal points the same way: {{f_gas}} gas tenders opened in September and October 2025 ended without a winner and only {{c_gas}} were completed.
 
 **Second finding:** where bids did come, {{single}} of {{tenders}} tenders ({{single_share}}) had a single bidder. Their price was {{saving_one}} below the buyer's
 expected value (median), against {{saving_many}} with two or more bidders.
@@ -89,6 +90,9 @@ median(1 - awarded_net / expected_net) as median_saving
 
 - **Against the official portal:** it lists {{listed}} contracts for the month; {{received}} were received and {{missing}} are missing.
   The {{contracts}} used here leave out {{cancelled}} that were cancelled later.
+- **Against the portal's own list of failed tenders:** among tenders opened in September and October 2025, {{f_gas}} for gas ended without a winner and {{c_gas}}
+  were completed. For electricity it is the other way round: {{f_el}} and {{c_el}}. Counted on {{f_on}} by `scripts/portal_failed_tenders.py`; "without a
+  winner" also covers tenders where every bid was rejected, and tenders open for more than 7 to 12 days are not counted.
 - **Against the state auditor:** Ukraine's Accounting Chamber reports one participant in 81.8% of open tenders under the wartime rules in 2025, for all goods.
   For energy this project finds {{m_open_tender_wartime_rules}} of {{m_open_tender_wartime_rules_n}} (95% range {{m_open_tender_wartime_rules_range}}). The scope differs, so this is a comparison of size, not a match.
 - **Same kind of tender:** within electricity bought through the e-catalogue the gap stays: {{same_one}} with one bidder, {{same_more}} with more.
@@ -99,7 +103,8 @@ median(1 - awarded_net / expected_net) as median_saving
 - The saving is measured against the buyer's own estimate, which can be too high or too low. The link with the number of bidders is not proof of cause.
 - One month and three energy codes. October is the start of the heating season, so other months may differ.
 - Tenders that ended without any contract are not in the data. Failed tenders are seen only through the direct contract that followed.
-- The legal reason is what the buyer entered. Nobody checked here whether it was justified, and the empty tender itself was not looked up.
+- The legal reason is what the buyer entered. Nobody checked here whether it was justified. Failed tenders were compared as totals, not
+  matched one by one to the contracts.
 - One empty tender can lead to more than one direct contract, so {{gas_nobody}} is a share of contracts, not of tenders.
 - Some wartime purchases are hidden or partly hidden for security.
 - Two very large contracts make up {{top2}} of the total value, so results are given as counts and medians.
