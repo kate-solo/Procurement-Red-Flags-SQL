@@ -1,0 +1,5 @@
+method,tenders,single_bid,avg_bidders,single_bid_share,share_low,share_high
+All tenders,1131,271,4.1432,0.2396,0.2156,0.2653
+Open tender (wartime rules),176,102,1.8125,0.5795,0.5057,0.65
+Price request in the e-catalogue,945,164,4.6,0.1735,0.1507,0.199
+Simplified tender,10,5,2.0,0.5,0.2366,0.7634

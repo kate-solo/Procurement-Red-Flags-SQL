@@ -1,0 +1,10 @@
+method,time_open,tenders,single_bid_share,median_bidders,shortest_days
+Open tender (wartime rules),10 days or more,21,0.4762,2.0,10.0833
+Open tender (wartime rules),7 to 10 days,155,0.5935,1.0,7.0417
+Price request in the e-catalogue,3 to 7 days,615,0.1626,4.0,3.0
+Price request in the e-catalogue,7 to 10 days,8,0.25,4.0,7.0
+Price request in the e-catalogue,under 3 days,322,0.1925,4.0,2.0417
+Simplified tender,10 days or more,1,1.0,1.0,12.0
+Simplified tender,3 to 7 days,5,0.8,1.0,3.0
+Simplified tender,7 to 10 days,3,0.0,4.0,7.0
+Simplified tender,under 3 days,1,0.0,3.0,2.0

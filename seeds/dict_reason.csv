@@ -1,0 +1,20 @@
+reason_code,legal_reference_uk,legal_reference,reason,reason_group
+naturalGas,Підпункт 18 пункту 13,Subparagraph 18 of paragraph 13,Gas supplier with public service duties,One possible supplier
+belowThresholdUnsuccessful,Підпункт 2 пункту 9,Subparagraph 2 of paragraph 9,Simplified tender had no participants,No bids came
+heatingSeason,Підпункт 22 пункту 13,Subparagraph 22 of paragraph 13,Equipment for the heating season,Other legal reason
+openUnsuccessful,Підпункт 6 пункту 13,Subparagraph 6 of paragraph 13,Open tender got no bids,No bids came
+combatArea,Підпункт 2 пункту 13,Subparagraph 2 of paragraph 13,Buyer is in a combat area,Urgent or wartime
+legalServices,Підпункт 9 пункту 13,Subparagraph 9 of paragraph 13,Legal services,Other legal reason
+criticalInfrastructure,Підпункт 13 пункту 13,Subparagraph 13 of paragraph 13,Protecting energy infrastructure,Urgent or wartime
+civilProtection,Підпункт 15 пункту 13,Subparagraph 15 of paragraph 13,Protecting energy facilities and staff,Urgent or wartime
+marketUnsuccessful,Підпункт 16 пункту 13,Subparagraph 16 of paragraph 13,E-catalogue request failed,No bids came
+inclusivity,Абзац 40 пункту 13,Paragraph 40 of paragraph 13,Small purchase from an inclusive employer,Other legal reason
+defencePurchase,Підпункт 21 пункту 13,Subparagraph 21 of paragraph 13,Defence works and tasks,Urgent or wartime
+quick,Підпункт 4 пункту 13,Subparagraph 4 of paragraph 13,Urgent need,Urgent or wartime
+additionalPurchase,Підпункт 7 пункту 13,Subparagraph 7 of paragraph 13,More goods from the same supplier,Other legal reason
+additionalConstruction,Підпункт 8 пункту 13,Subparagraph 8 of paragraph 13,More services from the same contractor,Other legal reason
+technicalReasons,Абзац 4 підпункту 5 пункту 13,"Paragraph 4, subparagraph 5, clause 13",Only one supplier for technical reasons,One possible supplier
+lastHope,Абзац 6 підпункту 5 пункту 13,"Paragraph 6, subparagraph 5, clause 13",Supplier of last resort or universal service,One possible supplier
+contestWinner,Абзац 3 підпункту 5 пункту 13,"Paragraph 3, subparagraph 5, clause 13",Winner of a design contest,Other legal reason
+DUS,Абзац 3 пункту 9,Paragraph 3 of clause 9,State administration purchase under martial law,Urgent or wartime
+none_given,,,"Small purchase, no reason required",Small purchase

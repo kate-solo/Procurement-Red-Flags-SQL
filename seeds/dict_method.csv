@@ -1,0 +1,10 @@
+method_type,name_uk,method,competition
+aboveThreshold,Відкриті торги з особливостями,Open tender (wartime rules),Competitive
+aboveThresholdUA,Відкриті торги,Open tender,Competitive
+aboveThresholdEU,Відкриті торги з публікацією англійською мовою,Open tender published in English,Competitive
+belowThreshold,Спрощена закупівля,Simplified tender,Competitive
+priceQuotation,Запит ціни пропозицій (електронний каталог),Price request in the e-catalogue,Competitive
+closeFrameworkAgreementSelectionUA,Відбір для закупівлі за рамковою угодою,Call-off under a framework agreement,Competitive
+reporting,Звіт про договір без використання електронної системи,Direct contract (reported),Direct
+negotiation,Переговорна процедура,Negotiated procedure,Direct
+negotiation.quick,Переговорна процедура (скорочена),Negotiated procedure (urgent),Direct

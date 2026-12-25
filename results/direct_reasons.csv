@@ -1,0 +1,15 @@
+reason_group,reason,contracts,share_of_direct,share_of_direct_value,median_value_uah
+No bids came,E-catalogue request failed,22,0.0032,0.0008,114188.475
+No bids came,Open tender got no bids,3468,0.5042,0.3133,194818.85
+One possible supplier,Gas supplier with public service duties,223,0.0324,0.5438,170526.0
+One possible supplier,Only one supplier for technical reasons,749,0.1089,0.1009,358266.3
+One possible supplier,Supplier of last resort or universal service,370,0.0538,0.0217,102281.82
+Other legal reason,Equipment for the heating season,6,0.0009,0.0003,283294.04
+Other legal reason,More goods from the same supplier,8,0.0012,0.0002,84780.585
+Other legal reason,More services from the same contractor,7,0.001,0.0002,99473.5
+Other legal reason,Winner of a design contest,1,0.0001,0.0,223139.88
+Small purchase,"Small purchase, no reason required",1935,0.2813,0.012,25578.9
+Urgent or wartime,Buyer is in a combat area,36,0.0052,0.002,124737.835
+Urgent or wartime,Defence works and tasks,1,0.0001,0.0,113684.0
+Urgent or wartime,State administration purchase under martial law,4,0.0006,0.0,76086.775
+Urgent or wartime,Urgent need,48,0.007,0.0047,161141.94

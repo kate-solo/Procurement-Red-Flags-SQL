@@ -1,0 +1,38 @@
+version: 2
+models:
+  - name: stg_tender
+    columns:
+      - {name: tender_id, data_tests: [unique, not_null]}
+  - name: dim_region
+    columns:
+      - {name: region, data_tests: [unique, not_null]}
+  - name: dim_method
+    columns:
+      - {name: method_type, data_tests: [unique, not_null]}
+  - name: dim_reason
+    columns:
+      - {name: reason_code, data_tests: [unique, not_null]}
+  - name: fct_tender
+    description: One row per competitive tender that ended with a contract.
+    columns:
+      - {name: tender_id, data_tests: [unique, not_null]}
+      - {name: bidders, data_tests: [not_null]}
+  - name: fct_contract
+    description: One row per energy contract signed in October 2025.
+    columns:
+      - {name: contract_id, data_tests: [unique, not_null]}
+      - name: method_type
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_method'), field: method_type}
+      - name: reason_code
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_reason'), field: reason_code}
+      - name: region
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_region'), field: region}
+      - {name: competition, data_tests: [not_null]}
+      - {name: signed_date, data_tests: [not_null]}
+      - {name: awarded_net, data_tests: [not_null]}

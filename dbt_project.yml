@@ -1,0 +1,8 @@
+name: procurement_red_flags
+version: "1.0.0"
+profile: procurement_red_flags
+vars:
+  data_dir: data/raw      # CI overrides this with data/sample
+models:
+  procurement_red_flags:
+    +materialized: table
